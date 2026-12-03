@@ -1,0 +1,14 @@
+# Publish only the source, tests and project metadata listed here.
+*
+!/.gitignore
+!/README.md
+!/LICENSE
+!/app/
+!/app/__init__.py
+!/app/__main__.py
+!/app/htmlproto.py
+!/app/questions.py
+!/app/workflow.py
+!/tests/
+!/tests/test_htmlproto.py
+!/tests/test_cli.py
